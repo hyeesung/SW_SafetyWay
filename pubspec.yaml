@@ -1,0 +1,42 @@
+name: sw_flutter
+description: "SafeWay - 안전한 길찾기 앱"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.1.0
+
+  # UI/폰트
+  cupertino_icons: ^1.0.8
+
+  # 지도 및 위치
+  google_maps_flutter: ^2.7.0      # Google Maps 표시
+  geolocator: ^12.0.0               # GPS 위치 추적
+  url_launcher: ^6.3.2              # 외부 지도 앱 열기
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+  # 이미지/에셋 (필요시 추가)
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+
+  # 커스텀 폰트 (필요시 추가)
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
